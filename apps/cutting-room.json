@@ -1,18 +1,18 @@
 {
  "app": "cutting-room",
- "version": "0.7.0",
- "released": "2026-12-27",
+ "version": "0.7.1",
+ "released": "2026-12-28",
  "packages": {
   "linux-x86_64": {
-   "url": "https://github.com/ckopsa/relay-downloads/releases/download/cutting-room-v0.7.0/cutting-room-linux-x86_64.tar.gz",
-   "sha256": "dc5c2db00a8c4e84553084c78523805c993ed03a2f89858807123599780c73bc",
-   "size": 166478766,
+   "url": "https://github.com/ckopsa/relay-downloads/releases/download/cutting-room-v0.7.1/cutting-room-linux-x86_64.tar.gz",
+   "sha256": "0af6e8e4f430fcefeb9f7a153a9906d372c0138643607e9f25d294126aabacaf",
+   "size": 166482020,
    "program": "cutting-room/cutting-room"
   },
   "macos-arm64": {
-   "url": "https://github.com/ckopsa/relay-downloads/releases/download/cutting-room-v0.7.0/cutting-room-macos-arm64.tar.gz",
-   "sha256": "98902eb70397791f6deb9c98aad02558f3d2150832ebd1ad8a664ddfd08755a9",
-   "size": 121373474,
+   "url": "https://github.com/ckopsa/relay-downloads/releases/download/cutting-room-v0.7.1/cutting-room-macos-arm64.tar.gz",
+   "sha256": "f505cbe998e2375823a5f4117fc7849fcdd397c2992834c9e3e87f072b76059c",
+   "size": 121374442,
    "program": "cutting-room/cutting-room"
   },
   "macos-x86_64": {
