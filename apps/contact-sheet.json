@@ -1,12 +1,12 @@
 {
  "app": "contact-sheet",
- "version": "0.4.2",
- "released": "2026-12-28",
+ "version": "0.5.0",
+ "released": "2026-12-30",
  "packages": {
   "linux-x86_64": {
-   "url": "https://github.com/ckopsa/relay-downloads/releases/download/contact-sheet-v0.4.2/contact-sheet-linux-x86_64.tar.gz",
-   "sha256": "7ea947a6837227fd694e2c242e6eba6a58d7ae9bbae4c96c9a129e6e4bbb50b7",
-   "size": 123950238,
+   "url": "https://github.com/ckopsa/relay-downloads/releases/download/contact-sheet-v0.5.0/contact-sheet-linux-x86_64.tar.gz",
+   "sha256": "3bd6aac3f6be853b6f749d09765a06226e6b07d90d7298fbe72a3f9bfcc5f9a0",
+   "size": 123983586,
    "program": "contact-sheet/contact-sheet"
   }
  }
